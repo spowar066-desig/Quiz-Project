@@ -1,0 +1,64 @@
+#btn{
+    display: flex;
+    width: 230px;
+    height: 30px;
+    margin: 10px;
+    margin-top: 10px;
+    border: none;
+   
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 10px;
+  
+}
+#btn:hover{
+    background-color: red;
+}
+#container{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+   
+    margin-left: 350px;
+    background: linear-gradient(180deg,rgb(80, 74, 74),rgb(151, 144, 144));
+}  
+#option{
+    background-color: rgb(151, 51, 118);
+    height: auto;
+    width: 250px;
+    border-radius: 10px;
+    margin-left: 120px;
+    margin-top: 25px;
+  
+   
+   
+}
+h1{
+    justify-content: center;
+    display: flex;
+    color: green;
+    font-size: 30px;
+}
+#question{
+    background-color: red;
+    justify-content: center;
+    display: flex;
+    font-size: 20px;
+
+}
+#score{
+   justify-content: center;
+    display: flex;
+}
+
+#btnskip{
+    justify-content: center;
+    display: flex;
+    margin-top: 10px;
+}
+#skipbtn{
+    width: 70px;
+}
+#skipbtn:hover{
+    background-color: red;
+}
